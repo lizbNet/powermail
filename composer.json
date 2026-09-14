@@ -112,6 +112,9 @@
 			"web-dir": ".build/public",
 			"extension-key": "powermail",
 			"ignore-as-root": false
+		},
+		"branch-alias": {
+			"dev-typo3-v14": "14.0.x-dev"
 		}
 	}
 }
